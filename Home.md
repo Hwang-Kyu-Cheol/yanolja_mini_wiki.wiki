@@ -12,7 +12,7 @@
 * [`/api/members/signup` - 회원가입](회원가입)
 * [`/api/members/login` - 로그인](로그인)
 * [`/api/members/mypage` - 회원 정보 조회](회원정보조회)
-* [`/api/members/orders` - 회원 주문 내역 조회](회원주문내역조)
+* [`/api/members/orders` - 회원 주문 내역 조회](회원주문내역조회)
 
 ## 장바구니(Cart)
 * [`/api/carts` - 장바구니 담기](장바구니담기)
