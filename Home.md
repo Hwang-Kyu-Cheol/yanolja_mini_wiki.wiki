@@ -3,7 +3,7 @@
 ## 숙소(Accommodation)
 * [`/api/accommodations` - 숙소 검색](숙소검색)
 * [`/api/accommodations/{숙소 id}` - 숙소 단일 조회](숙소단일조회)
-* [`/api/accommodations/{숙소 id}/roomTypes` - 숙소 객실 타입 조회](숙소객실타입조회)
+* [`/api/accommodations/{숙소 id}/roomtypes` - 숙소 객실 타입 조회](숙소객실타입조회)
 
 ## 객실 타입(RoomType)
 * [`/api/roomtypes/{객실 타입 id}` - 객실 타입 단일 조회](객실타입단일조회)
