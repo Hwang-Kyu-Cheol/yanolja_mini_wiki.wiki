@@ -1,5 +1,7 @@
 미니프로젝 API 명세서
 
+### BASE URL : https://api.hitit7mini.store
+
 ## 숙소(Accommodation)
 * [`/api/accommodations` - 숙소 검색](숙소검색)
 * [`/api/accommodations/{숙소 id}` - 숙소 단일 조회](숙소단일조회)
